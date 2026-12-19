@@ -1,0 +1,23 @@
+{
+  "name": "helloaikit-client-tools",
+  "version": "0.1.0",
+  "description": "Open-source, browser-local privacy redaction, table-to-Excel sanitization, and text diff utilities behind HelloAIKit (https://helloaikit.com)",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./privacy-redactor": "./src/privacy-redactor.js",
+    "./table-sanitizer": "./src/table-sanitizer.js",
+    "./text-diff": "./src/text-diff.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "license": "MIT",
+  "homepage": "https://helloaikit.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jrob1705/helloaikit-client-tools.git"
+  },
+  "keywords": ["privacy", "redaction", "excel", "spreadsheet", "text-diff", "browser-local", "client-side"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
